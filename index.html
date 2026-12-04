@@ -317,6 +317,29 @@ header{transition:box-shadow .3s ease}
 .nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:#3FD6C6;transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
 .nav-links a:hover::after{transform:scaleX(1)}
 }
+.ck-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.ck-pct{font-weight:700;font-size:18px;color:#127A70;font-variant-numeric:tabular-nums}
+.ck-track{height:8px;border-radius:99px;background:#E1E7EE;overflow:hidden}
+.ck-fill{height:100%;border-radius:99px;background:#127A70;transform-origin:left center;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.ck-list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:16px;line-height:1.45;color:#34445A}
+.ck-row{display:flex;align-items:flex-start;gap:12px;padding:9px 12px;background:#FFFFFF;border-radius:10px;border-left:3px solid #127A70;transition:opacity .3s ease,border-color .3s ease}
+.ck-box{flex:none;width:22px;height:22px;margin-top:1px}
+.ck-disc{fill:none;stroke:#D5DCE6;stroke-width:7}
+.ck-ring{fill:none;stroke:#127A70;stroke-width:7;stroke-linecap:round;stroke-dasharray:252;stroke-dashoffset:0;transform:rotate(-90deg);transform-origin:50% 50%}
+.ck-tick{fill:none;stroke:#127A70;stroke-width:10;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:0}
+.ck-stamp{align-self:flex-end;display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:2.5px solid #127A70;border-radius:99px;background:rgba(18,122,112,.08);color:#127A70;font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;transform:rotate(-8deg)}
+.ck-stamp svg{width:18px;height:18px;flex:none}
+.ck-stamp path{fill:none;stroke:#127A70;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+.ck-armed .ck-row{opacity:.5;border-left-color:#E1E7EE}
+.ck-armed .ck-ring{stroke-dashoffset:252}
+.ck-armed .ck-tick{stroke-dashoffset:60}
+.ck-armed .ck-fill{transform:scaleX(0)}
+.ck-armed .ck-stamp{opacity:0;transform:scale(.4) rotate(-8deg)}
+.ck-row.ck-on{opacity:1;border-left-color:#127A70}
+.ck-on .ck-ring{stroke-dashoffset:0;transition:stroke-dashoffset .42s cubic-bezier(.2,.7,.2,1)}
+.ck-on .ck-tick{stroke-dashoffset:0;transition:stroke-dashoffset .34s .22s cubic-bezier(.2,.8,.3,1)}
+.ck-stamp.ck-pop{animation:ck-pop .6s cubic-bezier(.2,1.5,.4,1) forwards}
+@keyframes ck-pop{0%{transform:scale(.4) rotate(-8deg);opacity:0}60%{opacity:1}100%{transform:scale(1) rotate(-8deg);opacity:1}}
 .hero-badge{position:absolute;left:-18px;bottom:32px;display:flex;align-items:center;gap:12px;background:#FFFFFF;color:#13294B;border-radius:18px;padding:12px 16px 12px 12px;box-shadow:0 18px 40px rgba(0,0,0,.28)}
 .menu-btn{display:none;width:44px;height:44px;flex:none;align-items:center;justify-content:center;border:1px solid #E1E7EE;border-radius:12px;background:#FFFFFF;color:#13294B;cursor:pointer;padding:0}
 .menu-btn .i-close{display:none}
@@ -462,15 +485,17 @@ header.is-scrolled{box-shadow:0 8px 28px rgba(19,41,75,.10)}
 
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px; padding-top: 12px">
-<div class="card" style="background: #F3F6F9; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font-size: 20px; font-weight: 600">Incluso em todos os planos</h3>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.45; color: #34445A">
-<li style="display: flex; gap: 10px"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#127A70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5" stroke-width="1.6" opacity=".4"/><path d="m8 12.4 2.7 2.7L16.2 9.6"/></svg>Anamnese e avaliação profissional</li>
-<li style="display: flex; gap: 10px"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#127A70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5" stroke-width="1.6" opacity=".4"/><path d="m8 12.4 2.7 2.7L16.2 9.6"/></svg>Planejamento alimentar individualizado</li>
-<li style="display: flex; gap: 10px"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#127A70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5" stroke-width="1.6" opacity=".4"/><path d="m8 12.4 2.7 2.7L16.2 9.6"/></svg>Prescrição de treino individualizada</li>
-<li style="display: flex; gap: 10px"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#127A70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5" stroke-width="1.6" opacity=".4"/><path d="m8 12.4 2.7 2.7L16.2 9.6"/></svg>Plano e treino no aplicativo</li>
-<li style="display: flex; gap: 10px"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#127A70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5" stroke-width="1.6" opacity=".4"/><path d="m8 12.4 2.7 2.7L16.2 9.6"/></svg>Suporte pelo WhatsApp, check-ins e ajustes conforme necessidade</li>
+<div class="card ck" id="incluso" style="background: #F3F6F9; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div class="ck-head"><h3 style="margin: 0; font-size: 20px; font-weight: 600">Incluso em todos os planos</h3><span class="ck-pct" aria-hidden="true">100%</span></div>
+<div class="ck-track" aria-hidden="true"><div class="ck-fill"></div></div>
+<ul class="ck-list">
+<li class="ck-row"><svg class="ck-box" viewBox="0 0 100 100" aria-hidden="true"><circle class="ck-disc" cx="50" cy="50" r="40"/><circle class="ck-ring" cx="50" cy="50" r="40"/><path class="ck-tick" d="M30 52 L44 66 L72 34"/></svg><span>Anamnese e avaliação profissional</span></li>
+<li class="ck-row"><svg class="ck-box" viewBox="0 0 100 100" aria-hidden="true"><circle class="ck-disc" cx="50" cy="50" r="40"/><circle class="ck-ring" cx="50" cy="50" r="40"/><path class="ck-tick" d="M30 52 L44 66 L72 34"/></svg><span>Planejamento alimentar individualizado</span></li>
+<li class="ck-row"><svg class="ck-box" viewBox="0 0 100 100" aria-hidden="true"><circle class="ck-disc" cx="50" cy="50" r="40"/><circle class="ck-ring" cx="50" cy="50" r="40"/><path class="ck-tick" d="M30 52 L44 66 L72 34"/></svg><span>Prescrição de treino individualizada</span></li>
+<li class="ck-row"><svg class="ck-box" viewBox="0 0 100 100" aria-hidden="true"><circle class="ck-disc" cx="50" cy="50" r="40"/><circle class="ck-ring" cx="50" cy="50" r="40"/><path class="ck-tick" d="M30 52 L44 66 L72 34"/></svg><span>Plano e treino no aplicativo</span></li>
+<li class="ck-row"><svg class="ck-box" viewBox="0 0 100 100" aria-hidden="true"><circle class="ck-disc" cx="50" cy="50" r="40"/><circle class="ck-ring" cx="50" cy="50" r="40"/><path class="ck-tick" d="M30 52 L44 66 L72 34"/></svg><span>Suporte pelo WhatsApp, check-ins e ajustes conforme necessidade</span></li>
 </ul>
+<div class="ck-stamp" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M26 52 L44 70 L76 32"/></svg><span>Tudo incluso</span></div>
 </div>
 <div class="card" style="background: #13294B; color: #FFFFFF; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
 <h3 style="margin: 0; font-size: 20px; font-weight: 600">No Online com Vídeo, além disso</h3>
@@ -691,6 +716,7 @@ header.is-scrolled{box-shadow:0 8px 28px rgba(19,41,75,.10)}
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js" defer></script>
+<script src="assets/checklist.js?v=1" defer></script>
 <script src="assets/animacoes.js?v=2" defer></script>
 </body>
 </html>
