@@ -251,6 +251,14 @@
         },
         {
           "@type": "Question",
+          "name": "Como funciona o acompanhamento depois da consulta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Você recebe o plano alimentar e o treino no aplicativo e conta com suporte pelo WhatsApp para dúvidas e ajustes pontuais, nos dias e horários de atendimento. A evolução é acompanhada com check-ins e o plano é ajustado conforme a necessidade. Na consulta presencial, o acompanhamento digital dura 60 dias; na consultoria online, dura o período do plano contratado."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Como faço para começar?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -340,6 +348,29 @@ header{transition:box-shadow .3s ease}
 .ck-on .ck-tick{stroke-dashoffset:0;transition:stroke-dashoffset .34s .22s cubic-bezier(.2,.8,.3,1)}
 .ck-stamp.ck-pop{animation:ck-pop .6s cubic-bezier(.2,1.5,.4,1) forwards}
 @keyframes ck-pop{0%{transform:scale(.4) rotate(-8deg);opacity:0}60%{opacity:1}100%{transform:scale(1) rotate(-8deg);opacity:1}}
+.flow{list-style:none;margin:0;padding:0}
+.flow-step{position:relative;display:flex;gap:18px;padding-bottom:26px}
+.flow-step:last-child{padding-bottom:0}
+.flow-step::before{content:"";position:absolute;left:19px;top:46px;bottom:6px;width:2px;background:rgba(63,214,198,.35)}
+.flow-step:last-child::before{display:none}
+.flow-dot{flex:none;width:40px;height:40px;border-radius:50%;background:rgba(63,214,198,.12);border:2px solid #3FD6C6;color:#3FD6C6;font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+.flow-step h3{margin:6px 0 4px;font-size:20px;font-weight:600;color:#FFFFFF}
+.flow-step p{margin:0;font-size:16px;line-height:1.55;color:#C9D4E3}
+.hours{margin:0;display:flex;flex-direction:column}
+.hours>div{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap;padding:13px 12px;margin:0 -12px;border-bottom:1px solid #E1E7EE;border-radius:10px}
+.hours>div:last-child{border-bottom:0}
+.hours dt{font-weight:600}
+.hours dd{margin:0;color:#34445A;font-variant-numeric:tabular-nums}
+.hours>div.is-today{background:#E6F5F2;border-bottom-color:transparent}
+.hours>div.is-today dt::after{content:" · hoje";font-weight:500;color:#0F6B62}
+.open-now{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:6px 12px;border-radius:99px}
+.open-now[hidden]{display:none}
+.open-now::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.open-now.is-open{background:#E6F5F2;color:#0F6B62}
+.open-now.is-closed{background:#F3F6F9;color:#4A5A70}
+.good-list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.5;color:#DCE4EF}
+.good-list li{display:flex;gap:10px}
+.good-list li::before{content:"";flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#3FD6C6}
 .hero-badge{position:absolute;left:-18px;bottom:32px;display:flex;align-items:center;gap:12px;background:#FFFFFF;color:#13294B;border-radius:18px;padding:12px 16px 12px 12px;box-shadow:0 18px 40px rgba(0,0,0,.28)}
 .menu-btn{display:none;width:44px;height:44px;flex:none;align-items:center;justify-content:center;border:1px solid #E1E7EE;border-radius:12px;background:#FFFFFF;color:#13294B;cursor:pointer;padding:0}
 .menu-btn .i-close{display:none}
@@ -382,6 +413,7 @@ header.is-scrolled{box-shadow:0 8px 28px rgba(19,41,75,.10)}
 <a href="#resultados">Resultados</a>
 <a href="#sobre">Sobre</a>
 <a href="#presencial">Consulta presencial</a>
+<a href="#atendimento">Atendimento e horários</a>
 <a href="#duvidas">Dúvidas</a>
 </div>
 </header>
@@ -599,6 +631,46 @@ header.is-scrolled{box-shadow:0 8px 28px rgba(19,41,75,.10)}
 <p style="margin: 0; font-size: 14px; color: #4A5A70">Cada consulta presencial é paga individualmente e não inclui retorno presencial.</p>
 </section>
 
+<!-- ATENDIMENTO E HORARIOS -->
+<section id="atendimento" style="background: #13294B; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 10vw, 96px) 20px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #3FD6C6">Atendimento e horários</p>
+<h2 style="margin: 0; font-size: clamp(30px, 7vw, 44px); line-height: 1.1; font-weight: 700; letter-spacing: -0.01em">Como funciona o seu acompanhamento</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #C9D4E3">Do dia da consulta até o fim do período contratado, você sabe exatamente o que esperar.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: clamp(32px, 5vw, 56px); align-items: start">
+<ol class="flow">
+<li class="flow-step"><span class="flow-dot" aria-hidden="true">1</span><div><h3>Consulta e avaliação</h3><p>Presencial em Lajedo-PE, com avaliação corporal, ou online, com anamnese e interação profissional.</p></div></li>
+<li class="flow-step"><span class="flow-dot" aria-hidden="true">2</span><div><h3>Plano no aplicativo</h3><p>Você recebe o planejamento alimentar e o treino individualizados no app, fáceis de consultar no dia a dia.</p></div></li>
+<li class="flow-step"><span class="flow-dot" aria-hidden="true">3</span><div><h3>Suporte pelo WhatsApp</h3><p>Dúvidas e ajustes pontuais direto comigo, nos dias e horários de atendimento.</p></div></li>
+<li class="flow-step"><span class="flow-dot" aria-hidden="true">4</span><div><h3>Check-ins e ajustes</h3><p>Acompanho sua evolução e ajusto o plano conforme a necessidade.</p></div></li>
+<li class="flow-step"><span class="flow-dot" aria-hidden="true">5</span><div><h3>Encerramento e continuidade</h3><p>Consulta presencial: 60 dias de acompanhamento digital. Consultoria online: o período do plano. Ao final, você pode seguir na consultoria online.</p></div></li>
+</ol>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div class="card" style="background: #FFFFFF; color: #13294B; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><h3 style="margin: 0; font-size: 20px; font-weight: 600">Horários de atendimento</h3><span class="open-now" hidden></span></div>
+<dl class="hours">
+<div data-days="1,2,3,4,5"><dt>Segunda a sexta</dt><dd>8h às 12h · 14h às 18h</dd></div>
+<div data-days="6"><dt>Sábado</dt><dd>8h às 12h</dd></div>
+<div data-days="0"><dt>Domingo</dt><dd>Fechado</dd></div>
+</dl>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A5A70">Consultas presenciais com horário agendado. A consultoria online e o suporte pelo WhatsApp seguem os mesmos dias e horários.</p>
+<a class="btn" href="https://wa.me/5587999910894?text=Ol%C3%A1%2C%20quero%20agendar%20um%20atendimento" style="text-align: center; text-decoration: none; font-weight: 700; font-size: 16px; color: #FFFFFF; background: #13294B; border-radius: 999px; padding: 14px 20px; min-height: 44px; box-sizing: border-box">Agendar pelo WhatsApp</a>
+</div>
+<div style="border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 17px; font-weight: 600">Bom saber</h3>
+<ul class="good-list">
+<li>Cada consulta presencial é paga individualmente e não inclui retorno presencial.</li>
+<li>Uma nova avaliação presencial é uma nova consulta.</li>
+<li>Em caso de sintomas ou urgência de saúde, procure atendimento médico.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
 <!-- FAQ -->
 <section id="duvidas" style="background: #FFFFFF; border-top: 1px solid #E1E7EE">
 <div style="max-width: 880px; margin: 0 auto; padding: clamp(56px, 10vw, 96px) 20px; display: flex; flex-direction: column; gap: 32px">
@@ -613,6 +685,7 @@ header.is-scrolled{box-shadow:0 8px 28px rgba(19,41,75,.10)}
 <details style="background: #F3F6F9; border-radius: 18px; padding: 22px 24px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 600; min-height: 28px">Preciso cortar tudo o que gosto de comer?<span class="faq-plus" aria-hidden="true" style="font-size: 26px; color: #127A70; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #4A5A70">Não. O plano é montado com base nas suas preferências e na sua rotina, inclusive com opções práticas do dia a dia, para ser possível de seguir.</p></details>
 <details style="background: #F3F6F9; border-radius: 18px; padding: 22px 24px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 600; min-height: 28px">Comecei a treinar agora (ou parei há anos). Serve para mim?<span class="faq-plus" aria-hidden="true" style="font-size: 26px; color: #127A70; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #4A5A70">Sim. O treino é prescrito para o seu nível atual, seu histórico e o que você tem disponível, e evolui junto com você.</p></details>
 <details style="background: #F3F6F9; border-radius: 18px; padding: 22px 24px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 600; min-height: 28px">Como funciona a consulta presencial?<span class="faq-plus" aria-hidden="true" style="font-size: 26px; color: #127A70; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #4A5A70">É uma consulta avulsa no consultório em Lajedo-PE, com avaliação presencial e 60 dias de acompanhamento digital. Cada consulta é paga individualmente, sem retorno presencial incluso.</p></details>
+<details style="background: #F3F6F9; border-radius: 18px; padding: 22px 24px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 600; min-height: 28px">Como funciona o acompanhamento depois da consulta?<span class="faq-plus" aria-hidden="true" style="font-size: 26px; color: #127A70; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #4A5A70">Você recebe o plano alimentar e o treino no aplicativo e conta com suporte pelo WhatsApp para dúvidas e ajustes pontuais, nos dias e horários de atendimento. A evolução é acompanhada com check-ins e o plano é ajustado conforme a necessidade. Na consulta presencial, o acompanhamento digital dura 60 dias; na consultoria online, dura o período do plano contratado. <a href="#atendimento">Ver horários</a>.</p></details>
 <details style="background: #F3F6F9; border-radius: 18px; padding: 22px 24px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 600; min-height: 28px">Como faço para começar?<span class="faq-plus" aria-hidden="true" style="font-size: 26px; color: #127A70; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #4A5A70">Escolha o plano acima e clique em "Quero este plano". Você cai no meu WhatsApp com a mensagem pronta e eu te passo os próximos passos.</p></details>
 </div>
 </div>
@@ -639,7 +712,9 @@ header.is-scrolled{box-shadow:0 8px 28px rgba(19,41,75,.10)}
 <div style="flex: 0 1 240px; display: flex; flex-direction: column; gap: 10px; font-size: 16px">
 <p style="margin: 0 0 4px; font-size: 14px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: #3FD6C6">Consultório</p>
 <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Dezenove%20de%20Maio%2C%20390%2C%20Centro%2C%20Lajedo%20-%20PE" target="_blank" rel="noopener" style="color: #FFFFFF; text-decoration: none; display: flex; flex-direction: column; gap: 10px"><span>Av. Dezenove de Maio, 390</span><span>Centro, Lajedo-PE · <span style="text-decoration: underline">Ver no mapa</span></span></a>
-<span>Atendimento com horário agendado</span>
+<span>Seg a sex: 8h–12h · 14h–18h</span>
+<span>Sábado: 8h–12h</span>
+<a href="#atendimento" style="color: #3FD6C6; text-decoration: none">Como funciona o atendimento</a>
 </div>
 <div style="flex: 0 1 240px; display: flex; flex-direction: column; gap: 10px; font-size: 16px">
 <p style="margin: 0 0 4px; font-size: 14px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: #3FD6C6">Contato</p>
@@ -693,6 +768,18 @@ header.is-scrolled{box-shadow:0 8px 28px rgba(19,41,75,.10)}
   document.getElementById('btn-essencial').addEventListener('click',function(){render('essencial');});
   document.getElementById('btn-video').addEventListener('click',function(){render('video');});
   render('essencial');
+  var openEl=document.querySelector('.open-now');
+  if(openEl){ try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Recife',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var get=function(t){ for(var i=0;i<parts.length;i++){ if(parts[i].type===t) return parts[i].value; } return ''; };
+    var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[get('weekday')];
+    var mins=(parseInt(get('hour'),10)%24)*60+parseInt(get('minute'),10);
+    var slots=(wd>=1&&wd<=5)?[[480,720],[840,1080]]:(wd===6?[[480,720]]:[]);
+    var isOpen=slots.some(function(sl){ return mins>=sl[0]&&mins<sl[1]; });
+    openEl.textContent=isOpen?'Aberto agora':'Fechado agora';
+    openEl.classList.add(isOpen?'is-open':'is-closed'); openEl.hidden=false;
+    [].forEach.call(document.querySelectorAll('.hours [data-days]'),function(r){ if(r.getAttribute('data-days').split(',').indexOf(String(wd))>-1) r.classList.add('is-today'); });
+  }catch(e){} }
   var mb=document.querySelector('.menu-btn'), mm=document.getElementById('menu-mobile');
   function setMenu(open){ if(!mb||!mm) return; mb.setAttribute('aria-expanded',open); mb.setAttribute('aria-label',open?'Fechar menu':'Abrir menu'); mm.hidden=!open; }
   if(mb&&mm){
