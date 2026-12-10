@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnóstico gratuito · Flowbotics</title>
+<meta name="claude:search" content="Questionário de diagnóstico gratuito da Flowbotics, com 7 perguntas sobre atendimento no WhatsApp, horário, site e o que trava as vendas da empresa. A pessoa preenche os dados, marca as opções e envia as respostas prontas para o WhatsApp da Flowbotics. Visual azul-marinho com formulário em uma coluna, estilo formulário de captação de leads.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: direto e confiável, de empresa local que resolve
+   IDEA: uma ficha de atendimento que vira mensagem de WhatsApp
+   PICTURE: o próprio formulário, com barra de progresso das 7 perguntas
+   COLOUR and TYPE: azul-marinho Flowbotics, azul de destaque; Plus Jakarta Sans + Inter
+   LAYOUT: faixa de topo escura, uma coluna calma de perguntas, envio no fim */
+:root{color-scheme:light dark;--bg:light-dark(#F3F7FE,#07122B);--card:light-dark(#FFFFFF,#0E1C3D);--ink:light-dark(#0A1733,#EAF1FF);--mute:light-dark(#4A5C7E,#A9B8D6);--line:light-dark(#D6E0F0,#22345E);--acc:light-dark(#0B6FD8,#4FB3FF);--accInk:light-dark(#FFFFFF,#07122B);--soft:light-dark(#E7F1FF,#13284F);--err:light-dark(#C4262E,#FF8A7A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.brand{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:#07122B;color:#fff;padding:28px 0 96px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+.brand svg{flex:none}
+.brand b{color:#4FB3FF;font-weight:800}
+.top h1{font-size:clamp(32px,6vw,46px);line-height:1.05;margin:36px 0 12px;text-wrap:balance;font-weight:800;letter-spacing:-.02em}
+.top p{margin:0;color:#C9D6EE;font-size:17px;max-width:560px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;color:#9DB0D3;font-size:14px}
+.facts span{display:flex;align-items:center;gap:6px}
+</style>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <img src="data:image/png;base64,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" alt="" width="48" height="21">
+      <span>Flow<b>botics</b></span>
+    </div>
+    <h1>Diagnóstico gratuito do seu negócio</h1>
+    <p>Responda 7 perguntas rápidas. A gente analisa seu atendimento, seu site e seus processos e te mostra onde sua empresa está perdendo vendas.</p>
+    <div class="facts"><span>Leva uns 2 minutos</span><span>Sem custo e sem compromisso</span><span>Resposta em até 48 horas</span></div>
+  </div>
+</header>
+
+<style>
+.sheet{margin-top:-64px;padding-bottom:56px}
+.prog{position:sticky;top:0;z-index:2;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;display:flex;align-items:center;gap:14px;box-shadow:0 10px 30px rgba(7,18,43,.12)}
+.prog .bar{flex:1;height:8px;border-radius:8px;background:var(--soft);overflow:hidden}
+.prog .bar i{display:block;height:100%;width:0;background:var(--acc);border-radius:8px;transition:width .3s}
+.prog span{font-size:14px;color:var(--mute);white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin-top:16px}
+.card h2{font-size:20px;line-height:1.25;margin:0 0 4px}
+.card .hint{margin:0 0 14px;color:var(--mute);font-size:14px}
+.n{display:inline-block;color:var(--acc);margin-right:6px}
+label.f{display:block;font-weight:500;font-size:15px;margin:14px 0 6px}
+label.f em{color:var(--mute);font-style:normal;font-weight:400}
+input[type=text],input[type=tel]{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+input:focus-visible,.opt input:focus-visible+span,button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:520px){.opts{grid-template-columns:minmax(0,1fr)}}
+.opt{position:relative;display:block;cursor:pointer}
+.opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opt span{display:flex;align-items:center;gap:10px;min-height:52px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);font-size:15px;line-height:1.3;transition:border-color .15s,background .15s}
+.opt span::before{content:"";flex:none;width:18px;height:18px;border:2px solid var(--line);border-radius:50%}
+.opt input[type=checkbox]+span::before{border-radius:5px}
+.opt input:checked+span{border-color:var(--acc);background:var(--soft);font-weight:500}
+.opt input:checked+span::before{border-color:var(--acc);background:var(--acc);box-shadow:inset 0 0 0 3px var(--soft)}
+.other{margin-top:10px;display:none}
+.other.on{display:block}
+.err{color:var(--err);font-size:14px;margin:8px 0 0;display:none}
+.card.bad{border-color:var(--err)}
+.card.bad .err{display:block}
+</style>
+<main class="wrap sheet">
+<form id="f" novalidate>
+  <div class="prog" aria-live="polite"><div class="bar"><i id="pb"></i></div><span id="pt">0 de 7 respondidas</span></div>
+
+  <section class="card" id="c-dados">
+    <h2>Seus dados</h2>
+    <p class="hint">Pra gente saber com quem está falando.</p>
+    <label class="f" for="nome">Seu nome</label>
+    <input type="text" id="nome" name="nome" autocomplete="name" required>
+    <label class="f" for="empresa">Nome da empresa</label>
+    <input type="text" id="empresa" name="empresa" autocomplete="organization" required>
+    <label class="f" for="zap">Seu WhatsApp</label>
+    <input type="tel" id="zap" name="zap" autocomplete="tel" placeholder="(87) 9 9999-9999" required>
+    <label class="f" for="cidade">Cidade <em>(opcional)</em></label>
+    <input type="text" id="cidade" name="cidade" autocomplete="address-level2">
+    <p class="err">Preencha seu nome, o nome da empresa e o WhatsApp.</p>
+  </section>
+
+  <div id="qs"></div>
+</form>
+</main>
+
+<style>
+.send{padding-bottom:64px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;border:0;border-radius:14px;background:var(--acc);color:var(--accInk);font:700 17px "Plus Jakarta Sans",Inter,sans-serif;cursor:pointer;text-decoration:none}
+.btn.wa{background:#1FA855;color:#fff}
+.ghost{background:transparent;color:var(--acc);border:1px solid var(--line);margin-top:10px}
+.note{color:var(--mute);font-size:14px;text-align:center;margin:12px 0 0}
+.done{display:none;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 24px;text-align:center}
+.done.on{display:block}
+.done h2{font-size:26px;line-height:1.15;margin:0 0 8px}
+.done p{color:var(--mute);margin:0 0 20px}
+.done .alt{font-size:14px;color:var(--mute);margin-top:16px}
+</style>
+<section class="wrap send">
+  <button class="btn" id="go" type="button">Quero meu diagnóstico gratuito</button>
+  <p class="note">Ao enviar, suas respostas vão prontas para o WhatsApp da Flowbotics.</p>
+  <div class="done" id="done" aria-live="polite">
+    <h2>Quase lá!</h2>
+    <p>Toque no botão abaixo para mandar suas respostas no nosso WhatsApp. A gente te responde por lá.</p>
+    <a class="btn wa" id="wa" href="https://wa.me/5587996801392" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+    <button class="btn ghost" id="copy" type="button">Copiar respostas</button>
+    <p class="alt">Se o WhatsApp não abrir, copie as respostas e mande para (87) 99680-1392.</p>
+  </div>
+</section>
+
+<script>
+{
+const Q=[
+ {id:"seg",t:"Qual o segmento da sua empresa?",type:"radio",o:["Clínica ou consultório","Academia ou estúdio","Loja ou comércio","Proteção veicular","Hotel ou pousada","Outro"],other:"Outro"},
+ {id:"vol",t:"Quantas mensagens chegam por dia no WhatsApp?",type:"radio",o:["Até 20","De 20 a 50","De 50 a 100","Mais de 100"]},
+ {id:"tempo",t:"Em quanto tempo vocês costumam responder?",type:"radio",o:["Na hora","Em até 30 minutos","Algumas horas depois","Só no dia seguinte"]},
+ {id:"fora",t:"Quem responde à noite e no fim de semana?",type:"radio",o:["Ninguém","Eu mesmo, pelo celular","Alguém da equipe","Já temos resposta automática"]},
+ {id:"site",t:"Sua empresa tem site?",type:"radio",o:["Sim, e aparece no Google","Sim, mas quase ninguém encontra","Não tenho site"]},
+ {id:"dor",t:"O que mais trava suas vendas hoje?",hint:"Pode marcar mais de uma.",type:"checkbox",o:["Demora pra responder","Perco cliente fora do horário","Equipe presa em tarefa repetida","Não apareço no Google","Cliente pede orçamento e some","Não sei de onde vêm meus clientes"]},
+ {id:"hora",t:"Melhor horário para a conversa de 20 minutos?",type:"radio",o:["Manhã","Tarde","Noite"]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const qs=document.getElementById("qs");
+qs.innerHTML=Q.map((q,i)=>`<section class="card" id="c-${q.id}" role="group" aria-labelledby="h-${q.id}">
+<h2 id="h-${q.id}"><span class="n">${i+1}.</span>${esc(q.t)}</h2>${q.hint?`<p class="hint">${esc(q.hint)}</p>`:'<p class="hint">Escolha uma opção.</p>'}
+<div class="opts">${q.o.map((o,j)=>`<label class="opt"><input type="${q.type}" name="${q.id}" value="${esc(o)}" id="${q.id}-${j}"><span>${esc(o)}</span></label>`).join("")}</div>
+${q.other?`<input type="text" class="other" id="${q.id}-other" aria-label="Qual segmento?" placeholder="Qual?">`:""}
+<p class="err">Escolha uma resposta.</p></section>`).join("");
+
+const f=document.getElementById("f"),pb=document.getElementById("pb"),pt=document.getElementById("pt");
+const answers=()=>Q.map(q=>{let v=[...f.querySelectorAll(`input[name="${q.id}"]:checked`)].map(x=>x.value);if(q.other&&v[0]===q.other){const t=document.getElementById(q.id+"-other").value.trim();if(t)v=["Outro: "+t]}return v});
+const KEY="flowbotics-diag";
+function save(){try{const d={};f.querySelectorAll("input").forEach(i=>{if(i.type==="radio"||i.type==="checkbox")d[i.id]=i.checked;else d[i.id]=i.value});localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
+function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||"{}");f.querySelectorAll("input").forEach(i=>{if(!(i.id in d))return;if(i.type==="radio"||i.type==="checkbox")i.checked=!!d[i.id];else i.value=d[i.id]})}catch(e){}}
+function update(){
+ const a=answers();const n=a.filter(v=>v.length).length;
+ pb.style.width=(n/7*100)+"%";pt.textContent=n+" de 7 respondidas";
+ Q.forEach(q=>{if(q.other){const sel=f.querySelector(`input[name="${q.id}"]:checked`);document.getElementById(q.id+"-other").classList.toggle("on",!!sel&&sel.value===q.other)}});
+ f.querySelectorAll(".card.bad").forEach(c=>{if(c.id==="c-dados"){if(dadosOk())c.classList.remove("bad")}else{const q=Q.find(q=>"c-"+q.id===c.id);if(q&&answers()[Q.indexOf(q)].length)c.classList.remove("bad")}});
+}
+const g=id=>document.getElementById(id).value.trim();
+const dadosOk=()=>g("nome")&&g("empresa")&&g("zap").replace(/\D/g,"").length>=10;
+function message(){
+ const a=answers();
+ const L=["Olá, Flowbotics! Quero meu diagnóstico gratuito.","",`*Nome:* ${g("nome")}`,`*Empresa:* ${g("empresa")}`,`*WhatsApp:* ${g("zap")}`];
+ if(g("cidade"))L.push(`*Cidade:* ${g("cidade")}`);
+ L.push("");Q.forEach((q,i)=>L.push(`*${i+1}. ${q.t}*`,a[i].join(", "),""));
+ return L.join("\n").trim();
+}
+f.addEventListener("input",()=>{update();save()});
+f.addEventListener("change",()=>{update();save()});
+f.addEventListener("submit",e=>e.preventDefault());
+const done=document.getElementById("done"),go=document.getElementById("go"),wa=document.getElementById("wa");
+go.addEventListener("click",()=>{
+ const a=answers();let first=null;
+ const cd=document.getElementById("c-dados");if(!dadosOk()){cd.classList.add("bad");first=first||cd}
+ Q.forEach((q,i)=>{const c=document.getElementById("c-"+q.id);if(!a[i].length){c.classList.add("bad");first=first||c}});
+ if(first){first.scrollIntoView({behavior:"smooth",block:"center"});return}
+ wa.href="https://wa.me/5587996801392?text="+encodeURIComponent(message());
+ done.classList.add("on");go.style.display="none";done.scrollIntoView({behavior:"smooth",block:"center"});
+});
+document.getElementById("copy").addEventListener("click",async e=>{
+ const b=e.currentTarget;try{await navigator.clipboard.writeText(message());b.textContent="Respostas copiadas"}catch(err){b.textContent="Não deu para copiar"}
+ setTimeout(()=>b.textContent="Copiar respostas",2500);
+});
+load();update();
+}
+</script>
+</body>
+</html>
